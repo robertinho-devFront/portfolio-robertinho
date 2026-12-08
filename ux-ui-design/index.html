@@ -23,7 +23,8 @@
 	<meta name="twitter:image" content="https://robertinho-devfront.github.io/portfolio-robertinho/images/og-bobbyconcept.jpg">
 	<link rel="preload" href="../assets/fonts/web/arvo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="../assets/css/pages.css">
-	<script>document.documentElement.classList.add('js');</script>
+	<style>.ab-pending [data-ab]{visibility:hidden}</style>
+	<script>document.documentElement.classList.add('js','ab-pending');setTimeout(function(){document.documentElement.classList.remove('ab-pending')},1500);</script>
 	<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Service", "name": "UX/UI design", "serviceType": "UX/UI design", "description": "Audit UX, parcours utilisateur, maquettes Figma et prototypes testés pour sites et applications d'entreprise. Des interfaces qui convertissent. Dès 450 €.", "url": "https://robertinho-devfront.github.io/portfolio-robertinho/ux-ui-design/", "areaServed": "FR", "audience": {"@type": "BusinessAudience"}, "provider": {"@type": "Person", "name": "Roberto Da Silva", "url": "https://robertinho-devfront.github.io/portfolio-robertinho/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://robertinho-devfront.github.io/portfolio-robertinho/"}, {"@type": "ListItem", "position": 2, "name": "UX/UI design", "item": "https://robertinho-devfront.github.io/portfolio-robertinho/ux-ui-design/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vous livrez à nos développeurs ou vous développez ?", "acceptedAnswer": {"@type": "Answer", "text": "Les deux sont possibles. Je livre des maquettes Figma prêtes à intégrer, ou je développe moi-même le site en WordPress ou en front sur mesure."}}, {"@type": "Question", "name": "L'accessibilité est-elle prise en compte ?", "acceptedAnswer": {"@type": "Answer", "text": "Dès la maquette : contrastes, tailles de texte, zones cliquables, navigation au clavier. C'est moins cher de bien faire au départ que de corriger après."}}, {"@type": "Question", "name": "Nous n'avons pas de données analytics. C'est un problème ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. On s'appuie alors sur des tests utilisateurs et des entretiens. Et je vous aide à installer une mesure simple pour la suite."}}, {"@type": "Question", "name": "Combien d'écrans faut-il prévoir ?", "acceptedAnswer": {"@type": "Answer", "text": "On le définit ensemble au cadrage, à partir de vos parcours prioritaires. Le calculateur de la page d'accueil donne un premier ordre d'idée."}}]}]</script>
 </head>
 <body data-page="uxui">
@@ -39,7 +40,7 @@
 			<a href="../ux-ui-design/" aria-current="page">UX/UI design</a>
 			<a href="../creation-site-wordpress/">Sites WordPress</a>
 			</nav>
-			<a class="btn btn--small" href="../#contact" data-cta="header">Demander un devis <i aria-hidden="true">→</i></a>
+			<a class="btn btn--small" href="../#contact" data-cta="header"><span data-ab="cta_devis" data-ab-b="Parler de mon projet">Demander un devis</span> <i aria-hidden="true">→</i></a>
 		</div>
 	</header>
 
@@ -55,7 +56,7 @@
 					<h1 id="h1">Des interfaces que vos clients comprennent <em class="t">sans mode d'emploi.</em></h1>
 					<p class="lead">Audit, parcours, maquettes Figma et prototypes testés&nbsp;: je conçois vos sites et applications pour qu'ils convertissent, avant d'écrire la moindre ligne de code.</p>
 					<div class="actions">
-						<a class="btn" href="../#contact" data-cta="hero">Demander un devis <i aria-hidden="true">→</i></a>
+						<a class="btn" href="../#contact" data-cta="hero"><span data-ab="cta_devis" data-ab-b="Parler de mon projet">Demander un devis</span> <i aria-hidden="true">→</i></a>
 						<a class="quiet" href="#realisations" data-cta="hero-work">Voir des réalisations <span aria-hidden="true">→</span></a>
 					</div>
 					<ul class="facts">
@@ -170,7 +171,7 @@
 						<p>Trois lignes suffisent. Je réponds personnellement, avec des questions utiles.</p>
 					</div>
 				</div>
-				<a class="btn" href="../#contact" data-cta="final">Demander un devis <i aria-hidden="true">→</i></a>
+				<a class="btn" href="../#contact" data-cta="final"><span data-ab="cta_devis" data-ab-b="Parler de mon projet">Demander un devis</span> <i aria-hidden="true">→</i></a>
 			</div>
 		</section>
 
@@ -195,6 +196,7 @@
 			</nav>
 		</div>
 	</footer>
+	<script src="../assets/js/track.js"></script>
 	<script src="../assets/js/pages.js" defer></script>
 </body>
 </html>

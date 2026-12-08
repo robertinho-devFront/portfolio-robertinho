@@ -23,7 +23,8 @@
 	<meta name="twitter:image" content="https://robertinho-devfront.github.io/portfolio-robertinho/images/og-bobbyconcept.jpg">
 	<link rel="preload" href="../assets/fonts/web/arvo-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="../assets/css/pages.css">
-	<script>document.documentElement.classList.add('js');</script>
+	<style>.ab-pending [data-ab]{visibility:hidden}</style>
+	<script>document.documentElement.classList.add('js','ab-pending');setTimeout(function(){document.documentElement.classList.remove('ab-pending')},1500);</script>
 	<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Service", "name": "Sites WordPress", "serviceType": "Sites WordPress", "description": "Création et refonte de sites WordPress et boutiques WooCommerce pour entreprises : design sur mesure, SEO, vitesse, accessibilité. Vous gardez la main. Dès 1 000 €.", "url": "https://robertinho-devfront.github.io/portfolio-robertinho/creation-site-wordpress/", "areaServed": "FR", "audience": {"@type": "BusinessAudience"}, "provider": {"@type": "Person", "name": "Roberto Da Silva", "url": "https://robertinho-devfront.github.io/portfolio-robertinho/"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://robertinho-devfront.github.io/portfolio-robertinho/"}, {"@type": "ListItem", "position": 2, "name": "Sites WordPress", "item": "https://robertinho-devfront.github.io/portfolio-robertinho/creation-site-wordpress/"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Pourquoi WordPress ?", "acceptedAnswer": {"@type": "Answer", "text": "C'est le système le plus utilisé au monde : vos équipes le prennent en main vite, et vous ne dépendez pas d'un seul prestataire pour faire évoluer votre site."}}, {"@type": "Question", "name": "Pourrons-nous modifier le site nous-mêmes ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, c'est le but. Je vous forme à l'administration des pages, produits et articles, et le site est construit pour que ce soit simple."}}, {"@type": "Question", "name": "Le référencement est-il inclus ?", "acceptedAnswer": {"@type": "Answer", "text": "Les bases techniques le sont : structure, balises, vitesse, données structurées, plan du site. Une stratégie de contenus plus poussée peut s'ajouter selon vos objectifs."}}, {"@type": "Question", "name": "Et l'hébergement, le nom de domaine ?", "acceptedAnswer": {"@type": "Answer", "text": "On choisit ensemble une solution adaptée à votre trafic et à votre budget, et je m'occupe de la mise en ligne."}}]}]</script>
 </head>
 <body data-page="wordpress">
@@ -39,7 +40,7 @@
 			<a href="../ux-ui-design/">UX/UI design</a>
 			<a href="../creation-site-wordpress/" aria-current="page">Sites WordPress</a>
 			</nav>
-			<a class="btn btn--small" href="../#contact" data-cta="header">Demander un devis <i aria-hidden="true">→</i></a>
+			<a class="btn btn--small" href="../#contact" data-cta="header"><span data-ab="cta_devis" data-ab-b="Parler de mon projet">Demander un devis</span> <i aria-hidden="true">→</i></a>
 		</div>
 	</header>
 
@@ -55,7 +56,7 @@
 					<h1 id="h1">Un site WordPress qui vend, <em class="t">pas juste qui existe.</em></h1>
 					<p class="lead">Site vitrine, boutique WooCommerce ou refonte&nbsp;: design sur mesure, intégration propre, référencement et vitesse pensés dès le départ. Et vos équipes gardent la main sur les contenus.</p>
 					<div class="actions">
-						<a class="btn" href="../#contact" data-cta="hero">Demander un devis <i aria-hidden="true">→</i></a>
+						<a class="btn" href="../#contact" data-cta="hero"><span data-ab="cta_devis" data-ab-b="Parler de mon projet">Demander un devis</span> <i aria-hidden="true">→</i></a>
 						<a class="quiet" href="#realisations" data-cta="hero-work">Voir des réalisations <span aria-hidden="true">→</span></a>
 					</div>
 					<ul class="facts">
@@ -168,7 +169,7 @@
 						<p>Trois lignes suffisent. Je réponds personnellement, avec des questions utiles.</p>
 					</div>
 				</div>
-				<a class="btn" href="../#contact" data-cta="final">Demander un devis <i aria-hidden="true">→</i></a>
+				<a class="btn" href="../#contact" data-cta="final"><span data-ab="cta_devis" data-ab-b="Parler de mon projet">Demander un devis</span> <i aria-hidden="true">→</i></a>
 			</div>
 		</section>
 
@@ -193,6 +194,7 @@
 			</nav>
 		</div>
 	</footer>
+	<script src="../assets/js/track.js"></script>
 	<script src="../assets/js/pages.js" defer></script>
 </body>
 </html>

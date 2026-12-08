@@ -1,4 +1,4 @@
-/* Roberto Da Silva · pages services : apparitions + mesure des CTA */
+/* Roberto Da Silva · pages services : apparitions (la mesure est dans track.js) */
 (function () {
 	'use strict';
 	var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -17,15 +17,6 @@
 	} else {
 		els.forEach(function (el) { el.classList.add('is-in'); });
 	}
-	document.querySelectorAll('[data-cta]').forEach(function (el) {
-		el.addEventListener('click', function () {
-			try {
-				var d = { cta: el.getAttribute('data-cta'), page: document.body.getAttribute('data-page') };
-				if (window.gtag) window.gtag('event', 'cta_click', d);
-				if (window.plausible) window.plausible('cta_click', { props: d });
-			} catch (e) { }
-		});
-	});
 	var y = document.querySelector('[data-year]');
 	if (y) y.textContent = new Date().getFullYear();
 })();

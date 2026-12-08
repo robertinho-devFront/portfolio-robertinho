@@ -36,7 +36,8 @@
 	<link rel="stylesheet" href="assets/css/main.css" />
 	<link rel="stylesheet" href="assets/css/v2.css" />
 	<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	<script>document.documentElement.classList.add('js');</script>
+	<style>.ab-pending [data-ab]{visibility:hidden}</style>
+	<script>document.documentElement.classList.add('js','ab-pending');setTimeout(function(){document.documentElement.classList.remove('ab-pending')},1500);</script>
 
 	<script type="application/ld+json">
 	{
@@ -86,7 +87,7 @@
 			<section class="panel v2-hero" id="top" data-label="Accueil" aria-labelledby="hero-title">
 				<div class="v2-hero__text">
 					<p class="v2-eyebrow">Roberto Da Silva · Studio créatif</p>
-					<h1 id="hero-title" class="v2-display">
+					<h1 id="hero-title" class="v2-display" data-ab="hero_title" data-ab-b="Du croquis au site <em>en ligne.</em><br>Un seul <em>interlocuteur.</em>">
 						Des marques qu'on <em>retient.</em><br>
 						Des sites qu'on <em>utilise.</em>
 					</h1>
@@ -523,6 +524,7 @@
 		</main>
 	</div>
 
+	<script src="assets/js/track.js"></script>
 	<script src="assets/js/jquery.min.js"></script>
 	<script src="assets/js/skel.min.js"></script>
 	<script src="assets/js/main.js"></script>

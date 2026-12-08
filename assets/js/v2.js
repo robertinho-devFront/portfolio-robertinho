@@ -8,16 +8,8 @@
 	var $ = function (s, c) { return (c || document).querySelector(s); };
 	var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
 
-	/* ---------- Mesure (GA4 / Plausible / A/B test) ---------- */
-	function track(name, data) {
-		try {
-			if (window.gtag) window.gtag('event', name, data || {});
-			if (window.plausible) window.plausible(name, { props: data || {} });
-		} catch (e) { /* silencieux */ }
-	}
-	$$('[data-cta]').forEach(function (el) {
-		el.addEventListener('click', function () { track('cta_click', { cta: el.getAttribute('data-cta') }); });
-	});
+	/* ---------- Mesure : tout passe par track.js (Umami + tests A/B) ---------- */
+	function track(name, data) { if (window.RDS) window.RDS.track(name, data); }
 
 	/* ---------- Défilement vers une ancre (liens hors #wrapper) ---------- */
 	function scrollToEl(el) {
