@@ -760,3 +760,9 @@ body.is-shielded [data-protect] img, body.is-shielded .gallery .modal img { filt
 .v2-me figcaption { display: flex; flex-direction: column; line-height: 1.25; }
 .v2-me b { font-family: var(--font-display); color: #fff; font-size: .95rem; }
 .v2-me span { font-size: .74rem; color: var(--ocre); }
+
+/* ---------- Lien vers les pages services ---------- */
+.v2-svc-link { display: inline-flex; align-items: center; gap: .4rem; margin-top: 1rem; align-self: flex-start; padding: .55rem .9rem; border-radius: 999px; background: var(--creme); color: var(--noir) !important; font: 700 .76rem/1 var(--font-body); transition: background .25s, transform .25s var(--ease); }
+.v2-svc-link span { display: inline-block; transition: transform .3s var(--ease); }
+.v2-svc-link:hover { background: var(--ocre); transform: translateY(-2px); }
+.v2-svc-link:hover span { transform: translateX(3px); }
