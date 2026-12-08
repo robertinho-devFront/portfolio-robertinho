@@ -748,3 +748,15 @@ body.is-shielded [data-protect] img, body.is-shielded .gallery .modal img { filt
 }
 .gallery .v2-web:hover .v2-gal-tag, .gallery .v2-web:focus-visible .v2-gal-tag { transform: none; opacity: 1; background: var(--terra); color: var(--noir); }
 .v2-case__visual--chess img { object-position: right center; }
+
+/* ---------- Photo humaine dans le contact ---------- */
+.v2-me { display: flex; align-items: center; gap: .8rem; margin: 0 0 1.2rem; }
+.v2-me img {
+	width: 4.4rem; height: 4.4rem; border-radius: 50%; flex: none;
+	box-shadow: 0 0 0 3px var(--petrole), 0 0 0 5px var(--terra), 0 .8rem 1.4rem -.6rem rgba(0, 0, 0, .5);
+	transition: transform .4s var(--ease);
+}
+.v2-me:hover img { transform: rotate(-4deg) scale(1.05); }
+.v2-me figcaption { display: flex; flex-direction: column; line-height: 1.25; }
+.v2-me b { font-family: var(--font-display); color: #fff; font-size: .95rem; }
+.v2-me span { font-size: .74rem; color: var(--ocre); }
